@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Ghalib",
+        "email": "ghalib@example.com",
+        "phone": "+92 3494647433",
+        "age": 1,
+        "gender": "Male",
+        "disease": [
+            "string"
+        ],
+        "is_admitted": false,
+        "date": "string",
+        "address": {
+            "street": "Stree 2 , gole",
+            "city": "Skardu",
+            "province": "Gilgit Baltistan"
+        },
+        "insurance": {
+            "company": "Health Care",
+            "policy_number": "1234"
+        },
+        "blood_group": "A+"
+    },
+    {
+        "name": "Qamar",
+        "email": "qamar@example.com",
+        "phone": "+92 3394647800",
+        "age": 1,
+        "gender": "Male",
+        "disease": [
+            "string"
+        ],
+        "is_admitted": true,
+        "date": "string",
+        "address": {
+            "street": "Stree 2 , gamba Skardu",
+            "city": "Skardu",
+            "province": "Gilgit Baltistan"
+        },
+        "insurance": {
+            "company": "Health Care",
+            "policy_number": "1234"
+        },
+        "blood_group": "A+"
+    },
+    {
+        "name": "Ghalib",
+        "email": "user@example.com",
+        "phone": "+92 3494647433",
+        "age": 1,
+        "gender": "Male",
+        "disease": [
+            "string"
+        ],
+        "is_admitted": true,
+        "date": "string",
+        "address": {
+            "street": "Stree 2 , gole",
+            "city": "Skardu",
+            "province": "Gilgit Baltistan"
+        },
+        "insurance": {
+            "company": "Health Care",
+            "policy_number": "1234"
+        },
+        "blood_group": "A+"
+    },
+    {
+        "name": "Ghalib",
+        "email": {
+            "message": "Eamil must be end with @gmail.com"
+        },
+        "phone": "+92 3494647433",
+        "age": 1,
+        "gender": "Male",
+        "disease": [
+            "string"
+        ],
+        "is_admitted": true,
+        "date": "string",
+        "address": {
+            "street": "Stree 2 , gole",
+            "city": "Skardu",
+            "province": "Gilgit Baltistan"
+        },
+        "insurance": {
+            "company": "Health Care",
+            "policy_number": "1234"
+        },
+        "blood_group": "A+"
+    }
+]
